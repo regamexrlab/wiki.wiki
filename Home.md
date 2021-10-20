@@ -2,11 +2,11 @@
 
 ## Team 
 
-<b>Director</b>
-<p>Leanne Chukoskie </p>
+<p><b>Director</b><br>
+Leanne Chukoskie</p>
 
-<b>Lab Manager</b>
-<p>Ara Jung</p>
+<p><b>Lab Manager</b><br>
+Ara Jung</p>
 
 <b>Graduate Students</b>
 <p>Minxin Cheng<br>
