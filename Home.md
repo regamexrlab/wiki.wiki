@@ -2,16 +2,16 @@
 
 ## Team 
 
-<p><b>Director</b></p>
+### <b>Director</b>
 <p>Leanne Chukoskie </p>
 
-<b>Lab Manager</b>
+### <b>Lab Manager</b>
 <p>Ara Jung</p>
 
-Graduate Students 
-Minxin Cheng 
-Trent Simmons 
-Sundararaman Rengarajan 
+### Graduate Students 
+<p>Minxin Cheng </p>
+<p>Trent Simmons </p>
+<p>Sundararaman Rengarajan </p>
 
  
 
