@@ -22,11 +22,10 @@ regamexrlab@northeastern.edu
 
 ### Phone Number 
 (617) 858-0146  
-Texting Okay 
 
 ### Mailing Address 
 402 Robinson Hall  
-360 Huntington Ave 
+360 Huntington Ave <br>
 Boston, MA 02115 
 
 ### Website 
