@@ -2,14 +2,13 @@
 
 ## Team 
 
-Director 
-Leanne Chukoskie 
+<p><b>Director</b></p>
+<p>Leanne Chukoskie </p>
 
-Lab Manager 
-Ara Jung 
+<b>Lab Manager</b>
+<p>Ara Jung</p>
 
 Graduate Students 
-
 Minxin Cheng 
 Trent Simmons 
 Sundararaman Rengarajan 
