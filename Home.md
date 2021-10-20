@@ -9,9 +9,9 @@
 <p>Ara Jung</p>
 
 <b>Graduate Students</b>
-Minxin Cheng
-Trent Simmons
-Sundararaman Rengarajan
+<p>Minxin Cheng<br>
+Trent Simmons<br>
+Sundararaman Rengarajan</p>
 
  
 
