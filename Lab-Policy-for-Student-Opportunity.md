@@ -19,6 +19,7 @@ Our lab will help you prepare the documents needed to submit a PEAK Award:
 <li>Week-by-week timeline for project</li>
 <li>Annotated bibliography </li> 
 </ul>
+
 ## Expectations 
 
 ReGame-XR Lab uses an agile methodology for our projects, a set of practices intended to improve the effectiveness of development professionals, teams, and organizations. We also expect our students to attend our daily, 15-minute meetings to share our work progress as often as their schedules allow. We are excited to invest in our students and share what we have learned, including the details of our project management system that facilitates collaboration and teamwork.<br>
