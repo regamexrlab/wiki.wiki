@@ -4,17 +4,14 @@ This guide will walk you through the steps of how to create work for yourself, t
 
 **Jira** is enterprise software that provides businesses with tools that help organize their development process. This way, not only will the business have a fine-tuned product, but also a repeatable process that any new employee can pick up on.
 
-To get to our main Jira:
-
-1.  Enter the URL into our Jira page at [regamexr.atlassian.net](http://regamexr.atlassian.net/ "http://regamexr.atlassian.net"). This is our Jira homepage, so I suggest bookmarking it.
+To get to our main Jira, Enter the URL into our Jira page at [regamexr.atlassian.net](http://regamexr.atlassian.net/ "http://regamexr.atlassian.net"). This is our Jira homepage, so I suggest bookmarking it.
 
 * * * * *
 
 #### **Jira board** is the visualization of all the tasks and their details such as status, assignee, epics, and even due dates.
 
-![](blob:https://regamexr.atlassian.net/faf9ea8f-7442-47a2-8418-97bd44978dbd#media-blob-url=true&id=181d4631-c1fd-4f82-8b65-6bed51304824&collection=contentId-2949154&contextId=2949154&mimeType=image%2Fpng&name=image-20210910-145058.png&size=61603&width=1133&height=478&alt=)
-
-Example of a Jira Board
+![Example of a Jira board](https://cdn.discordapp.com/attachments/850060517653086299/900745345225609296/image-20210910-145058.png)
+<i>Example of a Jira Board</i>
 
 To access the Jira board,
 
