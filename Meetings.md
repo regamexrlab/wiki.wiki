@@ -1,4 +1,3 @@
-## # Meetings 
 PoNG has 3 regular meetings each sprint with different purposes.  
 
 | | Daily Standup |
