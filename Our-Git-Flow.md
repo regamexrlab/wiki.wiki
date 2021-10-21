@@ -62,7 +62,6 @@ Sometimes they are typos, small misunderstandings, or developers deviate from th
 ### How to be proactive against Merge Conflicts
 <p>A good practice to avoid merge conflicts is comparing the branches you want to merge beforehand.  Fortunately, GitHub does this automatically when you start a pull request.</p>
 
----------
 ![Compare Merge Request](https://cdn.discordapp.com/attachments/850060517653086299/900879525859184660/Compare_Merge_Request.png)
 
 As you can see, the right side is being compared to the left side.  Scroll down and you will see the line by line differences between the code. This [link](https://github.com/octocat/linguist/compare/master...octocat:an-example-comparison-for-docs "https://github.com/octocat/linguist/compare/master...octocat:an-example-comparison-for-docs") will take you to a repo with examples of merge conflicts.
@@ -81,6 +80,5 @@ An [issue](https://guides.github.com/features/issues/ "https://guides.github.com
 
 For more information on Issues check out these links:
 
-[Creating Issues](https://docs.github.com/en/github/managing-your-work-on-github/creating-an-issue "https://docs.github.com/en/github/managing-your-work-on-github/creating-an-issue")
-
-[GitHub Issues - Git and GitHub for Poets](https://www.youtube.com/watch?v=WMykv2ZMyEQ "https://www.youtube.com/watch?v=WMykv2ZMyEQ")
+* [Creating Issues](https://docs.github.com/en/github/managing-your-work-on-github/creating-an-issue "https://docs.github.com/en/github/managing-your-work-on-github/creating-an-issue")
+* <a href="https://www.youtube.com/watch?v=WMykv2ZMyEQ" target="_blank">GitHub Issues - Git and GitHub for Poets</a>
