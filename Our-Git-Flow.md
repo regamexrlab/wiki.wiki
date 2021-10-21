@@ -1,10 +1,10 @@
-**Summary:** This doc breaks down the [Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow "https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow") that our PoNG developers utilize.
+**Summary:** This doc breaks down the [Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow "https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow") that our ReGame-XR developers utilize.
 
 This doc was written with the assumption that you are familiar with Git/Github and Jira. If you are not familiar with any of these tools, please refer to these links before continuing:
 
-[How to Use Jira](https://pong.atlassian.net/wiki/spaces/PS/pages/229179403/How+to+use+Jira "https://pong.atlassian.net/wiki/spaces/PS/pages/229179403/How+to+use+Jira")
+[How to Use Jira](https://github.com/regamexrlab/wiki/wiki/Jira-&-Confluence "https://github.com/regamexrlab/wiki/wiki/Jira-&-Confluence")
 
-[Working w/ Git and Github](https://pong.atlassian.net/l/c/sbDa0r1n "https://pong.atlassian.net/l/c/sbDa0r1n")
+[Working w/ Git or Github](https://github.com/regamexrlab/wiki/wiki/Working-with-Git-or-GitHub "https://github.com/regamexrlab/wiki/wiki/Working-with-Git-or-GitHub")
 
 * * * * *
 
