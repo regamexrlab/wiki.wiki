@@ -47,8 +47,7 @@ As much as we want to get things done right the first try, that is not usually t
 
 During the PR review process its possible for you to run into a **merge conflict**. This is an event that occurs when Git is unable to automatically resolve differences in code between two commits. 
 
-![](blob:https://pong.atlassian.net/ab231dfc-666b-4ba0-8fd0-da66e4f16c7d#media-blob-url=true&id=0cedf79b-de81-4c75-8676-7ca6e54e71ae&collection=contentId-552501254&contextId=552501254&mimeType=image%2Fpng&name=EtpLgEKusXGHOOk2aQz5tVJ_44MWww_rZYuAE785yzFk9bxP4dNnFlhqufuZzFhyP9lwVyZ7ItkZ4oHhxg21ZfpxPTvhHl0z5lSvHsFACq607jgcWj7ZzubOiaOYSQcK2M2O5BWh&size=63361&width=735&height=298&alt=)
-
+![Merge Conflicts](https://cdn.discordapp.com/attachments/850060517653086299/900877842882121818/Merge_Conflict.png)
 ~This picture illustrates a simple example of a merge conflict. Since the same text has been altered, when develop is pulled into main is will cause conflicts.~
 
 **Step by Step Guide:**\
@@ -58,7 +57,7 @@ During the PR review process its possible for you to run into a **merge conflict
 
 **There is not an all-encompassing process to deal with merge conflicts.**
 
-~Sometimes they are typos, small misunderstandings, or developers deviate from the initial ideas. In the latter case, the developer, code reviewer, and any other parties involved should meet to resolve the conflict.   After, make sure everyone talks about why the conflict happened. The design documents that are made for every project are what everyone should be referring to when they are working.  If there is a misunderstanding then it needs to be clarified in the design doc, as well.~
+<sub>Sometimes they are typos, small misunderstandings, or developers deviate from the initial ideas. In the latter case, the developer, code reviewer, and any other parties involved should meet to resolve the conflict.   After, make sure everyone talks about why the conflict happened. The design documents that are made for every project are what everyone should be referring to when they are working.  If there is a misunderstanding then it needs to be clarified in the design doc, as well.</sub>
 
 **How to be proactive against Merge Conflicts**
 
