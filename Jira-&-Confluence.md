@@ -19,6 +19,16 @@ To access the Jira board,
 
 2.  Alternatively, you can see the Recent projects section of the home screen.
 
+Under the “Active Sprints” menu is the sprint board with all the tickets that everyone is working on. There are 4 columns: 
+
+* **TO DO** – Issues that need to get started on
+* **IN PROGRESS** – Issues that have been started on
+* **QA** – Issues that need to be quality checked over by other team members
+* **DONE** – Issues that have been QA’ed and completed 
+
+※It is important to get work done earlier in the sprint so it gives time for team members to QA and for you to edit based on the feedback. 
+Remember to actively move your tickets along the board so your progress is accurately reflected. 
+
 * * * * *
 
 Now that we know how to get to our Jira board, we need to give ourselves work to do! We document our work in the form of **tickets** or **issues,** which are the individualized task/work that needs to be assigned. In our lab, we mainly use two different types of tickets-- **Task** or **Story.**
