@@ -55,9 +55,9 @@ During the PR review process its possible for you to run into a **merge conflict
 
 [In-Depth Video Guide](https://www.youtube.com/watch?v=__cR7uPBOIk "https://www.youtube.com/watch?v=__cR7uPBOIk") (The website looks a little different but all the steps are the same)
 
-**There is not an all-encompassing process to deal with merge conflicts.**
+**※ There is not an all-encompassing process to deal with merge conflicts.**
 
-<i>※ Sometimes they are typos, small misunderstandings, or developers deviate from the initial ideas. In the latter case, the developer, code reviewer, and any other parties involved should meet to resolve the conflict.   After, make sure everyone talks about why the conflict happened. The design documents that are made for every project are what everyone should be referring to when they are working.  If there is a misunderstanding then it needs to be clarified in the design doc, as well.</i>
+Sometimes they are typos, small misunderstandings, or developers deviate from the initial ideas. In the latter case, the developer, code reviewer, and any other parties involved should meet to resolve the conflict.   After, make sure everyone talks about why the conflict happened. The design documents that are made for every project are what everyone should be referring to when they are working.  If there is a misunderstanding then it needs to be clarified in the design doc, as well. ※
 
 **How to be proactive against Merge Conflicts**
 
