@@ -12,7 +12,7 @@ PoNG has 3 regular meetings each sprint with different purposes.
 
 * * * * *
 
-| Open/Close |
+| | Open/Close |
 | --- | --- |
 | Who | Everyone |
 | What | 60 minute meeting to close the current sprint and open a new one.  |
@@ -23,7 +23,7 @@ PoNG has 3 regular meetings each sprint with different purposes.
 
 * * * * *
 
-| Backlog Grooming |
+| | Backlog Grooming |
 | --- | --- |
 | Who | Voluntary, but everyone is welcome to join.  |
 | What | 60 minute to discuss the clarity of each ticket |
