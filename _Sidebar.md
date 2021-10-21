@@ -4,3 +4,5 @@
 
 ## Onboarding resources
 * [Jira & Confluence](https://github.com/regamexrlab/wiki/wiki/Jira-&-Confluence)
+* [Meetings](https://github.com/regamexrlab/wiki/wiki/Meetings)
+
