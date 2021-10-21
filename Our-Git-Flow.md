@@ -60,8 +60,8 @@ During the PR review process its possible for you to run into a **merge conflict
 Sometimes they are typos, small misunderstandings, or developers deviate from the initial ideas. In the latter case, the developer, code reviewer, and any other parties involved should meet to resolve the conflict.   After, make sure everyone talks about why the conflict happened. The design documents that are made for every project are what everyone should be referring to when they are working.  If there is a misunderstanding then it needs to be clarified in the design doc, as well.
 
 ### How to be proactive against Merge Conflicts
+<p>A good practice to avoid merge conflicts is comparing the branches you want to merge beforehand.  Fortunately, GitHub does this automatically when you start a pull request.</p>
 
-A good practice to avoid merge conflicts is comparing the branches you want to merge beforehand.  Fortunately, GitHub does this automatically when you start a pull request.
 ---------
 ![Compare Merge Request](https://cdn.discordapp.com/attachments/850060517653086299/900879525859184660/Compare_Merge_Request.png)
 
