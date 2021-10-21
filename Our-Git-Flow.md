@@ -57,14 +57,14 @@ During the PR review process its possible for you to run into a **merge conflict
 
 **※ There is not an all-encompassing process to deal with merge conflicts.**
 
-Sometimes they are typos, small misunderstandings, or developers deviate from the initial ideas. In the latter case, the developer, code reviewer, and any other parties involved should meet to resolve the conflict.   After, make sure everyone talks about why the conflict happened. The design documents that are made for every project are what everyone should be referring to when they are working.  If there is a misunderstanding then it needs to be clarified in the design doc, as well. ※
+Sometimes they are typos, small misunderstandings, or developers deviate from the initial ideas. In the latter case, the developer, code reviewer, and any other parties involved should meet to resolve the conflict.   After, make sure everyone talks about why the conflict happened. The design documents that are made for every project are what everyone should be referring to when they are working.  If there is a misunderstanding then it needs to be clarified in the design doc, as well.
 
-**How to be proactive against Merge Conflicts**
+### How to be proactive against Merge Conflicts
 
 A good practice to avoid merge conflicts is comparing the branches you want to merge beforehand.  Fortunately, GitHub does this automatically when you start a pull request.
 ---------
 ![Compare Merge Request](https://cdn.discordapp.com/attachments/850060517653086299/900879525859184660/Compare_Merge_Request.png)
----------
+
 As you can see, the right side is being compared to the left side.  Scroll down and you will see the line by line differences between the code. This [link](https://github.com/octocat/linguist/compare/master...octocat:an-example-comparison-for-docs "https://github.com/octocat/linguist/compare/master...octocat:an-example-comparison-for-docs") will take you to a repo with examples of merge conflicts.
 
 <i>※ You do not need to start the pull request to see the comparison </i>
