@@ -11,7 +11,6 @@ This doc was written with the assumption that you are familiar with Git/Github a
 Whenever we have a new project the first thing that should be done is create a git repository for our project. Then, create a **Develop** branch off the **Main** branch of the repo.
 
 ![Figure 1: Depiction of a general git work flow.](https://cdn.discordapp.com/attachments/850060517653086299/900876192062767104/gitflowchart_1.png)
-(i)[Original Image](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)(/i)
 
 The **Main** branch holds our base code and all of the versions of our project that are ready to be released to our client. Releases are made from main. When you make a release to send to the client, mark the commit on main with a **Tag**.
 
