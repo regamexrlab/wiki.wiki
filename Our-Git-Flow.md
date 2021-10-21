@@ -48,7 +48,7 @@ As much as we want to get things done right the first try, that is not usually t
 During the PR review process its possible for you to run into a **merge conflict**. This is an event that occurs when Git is unable to automatically resolve differences in code between two commits. 
 
 ![Merge Conflicts](https://cdn.discordapp.com/attachments/850060517653086299/900877842882121818/Merge_Conflict.png)
-~This picture illustrates a simple example of a merge conflict. Since the same text has been altered, when develop is pulled into main is will cause conflicts.~
+<i>This picture illustrates a simple example of a merge conflict. Since the same text has been altered, when develop is pulled into main is will cause conflicts.</i>
 
 **Step by Step Guide:**\
 [Git has its own walk-through](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/resolving-a-merge-conflict-on-github "https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/resolving-a-merge-conflict-on-github") on how to handle merge conflicts. Please read through this to understand the process and **please** reach out to a lead developer if you have further questions.
@@ -57,13 +57,13 @@ During the PR review process its possible for you to run into a **merge conflict
 
 **There is not an all-encompassing process to deal with merge conflicts.**
 
-<sub>Sometimes they are typos, small misunderstandings, or developers deviate from the initial ideas. In the latter case, the developer, code reviewer, and any other parties involved should meet to resolve the conflict.   After, make sure everyone talks about why the conflict happened. The design documents that are made for every project are what everyone should be referring to when they are working.  If there is a misunderstanding then it needs to be clarified in the design doc, as well.</sub>
+※Sometimes they are typos, small misunderstandings, or developers deviate from the initial ideas. In the latter case, the developer, code reviewer, and any other parties involved should meet to resolve the conflict.   After, make sure everyone talks about why the conflict happened. The design documents that are made for every project are what everyone should be referring to when they are working.  If there is a misunderstanding then it needs to be clarified in the design doc, as well.
 
 **How to be proactive against Merge Conflicts**
 
-A good practice to avoid merge conflicts is comparing the branches you want to merge beforehand.  Fortunately, Github does this automatically when you start a pull request.
+A good practice to avoid merge conflicts is comparing the branches you want to merge beforehand.  Fortunately, GitHub does this automatically when you start a pull request.
 
-![](blob:https://pong.atlassian.net/c11fe4cc-d2ed-4018-92f3-ca79b714485a#media-blob-url=true&id=863df90d-2718-4956-afc1-a3c1c5901620&collection=contentId-552501254&contextId=552501254&mimeType=image%2Fpng&name=HT1YQcyM5ySRvSVWVjdcOprND53RXYCSYGY746A8-EYgqFfXPish1ZHbUcqrU1KTiJneBemIKeN3vn-nLQZiFmriYPxQ9ImDwsope1JCiKQD7L1q2S7-LGvIpuK3HeE6l5dIfchf&size=9612&width=389&height=171&alt=)
+![Compare Merge Request](https://cdn.discordapp.com/attachments/850060517653086299/900879525859184660/Compare_Merge_Request.png)
 
 As you can see, the right side is being compared to the left side.  Scroll down and you will see the line by line differences between the code. This [link](https://github.com/octocat/linguist/compare/master...octocat:an-example-comparison-for-docs "https://github.com/octocat/linguist/compare/master...octocat:an-example-comparison-for-docs") will take you to a repo with examples of merge conflicts.
 
