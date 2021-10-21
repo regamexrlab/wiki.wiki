@@ -4,7 +4,7 @@ This guide will walk you through the steps of how to create work for yourself, t
 
 **Jira** is enterprise software that provides businesses with tools that help organize their development process. This way, not only will the business have a fine-tuned product, but also a repeatable process that any new employee can pick up on.
 
-To get to our main Jira, Enter the URL into our Jira page at [regamexr.atlassian.net](http://regamexr.atlassian.net/ "http://regamexr.atlassian.net"). This is our Jira homepage, so I would suggest bookmarking it.
+To get to our main Jira, Enter the URL into our Jira page at [regamexr.atlassian.net](http://regamexr.atlassian.net/ "http://regamexr.atlassian.net"). You will need to be invited to the space to gain access.
 
 * * * * *
 
@@ -70,9 +70,9 @@ Tickets are broken down into several components:
 -   **Exit Criteria** - This needs to have bullet points of DELIVERABLES that need to be completed in order for the ticket to be considered done.
 
 -   **Assignee -** Person responsible for finishing the ticket.
-
+-----
 ![Example of a ticket](https://cdn.discordapp.com/attachments/850060517653086299/900830174508109864/Ticket_example.png)
-
+-----
 
 There are also optional components that vary based on the type of ticket:
 
