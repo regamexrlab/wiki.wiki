@@ -10,9 +10,8 @@ This doc was written with the assumption that you are familiar with Git/Github a
 
 Whenever we have a new project the first thing that should be done is create a git repository for our project. Then, create a **Develop** branch off the **Main** branch of the repo.
 
-![](blob:https://pong.atlassian.net/e53a41a8-137b-4e66-8a30-c4c6e3e79509#media-blob-url=true&id=6518d4bd-cc4b-4da0-85c8-11b4e3cdfc29&collection=contentId-552501254&contextId=552501254&mimeType=image%2Fpng&name=gitflowchart%20(1).png&size=38456&width=800&height=455&alt=)
-
-**~Figure 1:~** ~Depiction of a general git work flow. Original Image(~[~https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow~](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow "https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow")~)~
+![Figure 1: Depiction of a general git work flow.](https://cdn.discordapp.com/attachments/850060517653086299/900876192062767104/gitflowchart_1.png)
+(i)[Original Image](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)(/i)
 
 The **Main** branch holds our base code and all of the versions of our project that are ready to be released to our client. Releases are made from main. When you make a release to send to the client, mark the commit on main with a **Tag**.
 
@@ -22,11 +21,10 @@ The features you make off this branch should be named after what you are develop
 
 The chart below depicts the flow of working on a Feature branch and how its brought into Develop:
 
-![](blob:https://pong.atlassian.net/b3e27282-0494-4a4c-955f-37bf1debb96b#media-blob-url=true&id=41844571-34c9-4086-bb73-ea5d65329e88&collection=contentId-552501254&contextId=552501254&mimeType=image%2Fpng&name=Slice%201%20(1).png&size=149690&width=1306&height=849&alt=)
+![Git Flow](https://cdn.discordapp.com/attachments/850060517653086299/900876794377420870/Git_Flow.png)
 
-Make sure you are using Github when you create a pull requests, so the process is documented and transparent to everyone on the team.
-
-Also, when assigning someone to review a pull request into our Main branch be sure to have more than one person review it.
+> Make sure you are using Github when you create a pull requests, so the process is documented and transparent to everyone on the team.
+> Also, when assigning someone to review a pull request into our Main branch be sure to have more than one person review it.
 
 * * * * *
 
