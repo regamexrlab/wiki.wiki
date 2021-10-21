@@ -19,7 +19,6 @@ To access the Jira board,
 
 2.  Alternatively, you can see the Recent projects section of the home screen.
 
-![How to access the main board](https://cpb-us-w2.wpmucdn.com/sites.northeastern.edu/dist/d/878/files/2020/09/Access-Jira-board.gif)
 * * * * *
 
 Now that we know how to get to our Jira board, we need to give ourselves work to do! We document our work in the form of **tickets** or **issues,** which are the individualized task/work that needs to be assigned. In our lab, we mainly use two different types of tickets-- **Task** or **Story.**
