@@ -5,6 +5,6 @@
 ## Onboarding resources
 * [Jira & Confluence](https://github.com/regamexrlab/wiki/wiki/Jira-&-Confluence)
 * [Meetings](https://github.com/regamexrlab/wiki/wiki/Meetings)
-* [Our Git Flow] (https://github.com/regamexrlab/wiki/wiki/Our-Git-Flow)
+* [Our Git Flow](https://github.com/regamexrlab/wiki/wiki/Our-Git-Flow)
 * [Data Integrity at ReGame-XR](https://github.com/regamexrlab/wiki/wiki/Data-Integrity-at-ReGame-XR)
 
