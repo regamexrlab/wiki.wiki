@@ -4,7 +4,7 @@ This guide will walk you through the steps of how to create work for yourself, t
 
 **Jira** is enterprise software that provides businesses with tools that help organize their development process. This way, not only will the business have a fine-tuned product, but also a repeatable process that any new employee can pick up on.
 
-To get to our main Jira, Enter the URL into our Jira page at [regamexr.atlassian.net](http://regamexr.atlassian.net/ "http://regamexr.atlassian.net"). This is our Jira homepage, so I suggest bookmarking it.
+To get to our main Jira, Enter the URL into our Jira page at [regamexr.atlassian.net](http://regamexr.atlassian.net/ "http://regamexr.atlassian.net"). This is our Jira homepage, so I would suggest bookmarking it.
 
 * * * * *
 
@@ -31,11 +31,11 @@ Think of these as administrative tasks. It's usually something that you can get 
 
 Stories = product to show for. This is closer to project building tickets, where you're working toward a finished product. Each story could be a feature or component of the project that needs working on. This type of work would need **reviewers** to do quality control on it**.**
 
-Both tasks and stories require Epics and Exit Criteria!
+<i>Note: Both tasks and stories require Epics and Exit Criteria!</i>
 
 ### Epic
 
-Epics serve as a way to group your work under a big umbrella. It's very helpful in categorizing tickets and organizing a project's [roadmap](https://regamexr.atlassian.net/jira/software/projects/TAS/boards/1/roadmap "https://regamexr.atlassian.net/jira/software/projects/TAS/boards/1/roadmap"), especially when you include due dates, so it's highly recommended that all tickets are assigned an epic.
+Epics serve as a way to group your work under a big umbrella. It's very helpful in categorizing tickets and organizing a project's [roadmap](https://regamexr.atlassian.net/jira/software/projects/ST/boards/3/roadmap "https://regamexr.atlassian.net/jira/software/projects/ST/boards/3/roadmap"), especially when you include due dates, so it's highly recommended that all tickets are assigned an epic.
 
 * * * * *
 
@@ -71,7 +71,8 @@ Tickets are broken down into several components:
 
 -   **Assignee -** Person responsible for finishing the ticket.
 
-Example of a story
+![Example of a ticket](https://cdn.discordapp.com/attachments/850060517653086299/900830174508109864/Ticket_example.png)
+
 
 There are also optional components that vary based on the type of ticket:
 
