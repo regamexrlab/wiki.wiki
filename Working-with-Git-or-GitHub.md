@@ -23,13 +23,13 @@ This video goes through the steps of using GitHub Desktop: [GitHub Desktop 2.0 -
 Preparation
 -----------
 
-You need a **GitHub account** before moving forward. [Create your account here](https://github.com/join "https://github.com/join") then send your username/ email to one of the leads to receive an invitation to join our GitHub @ [![](https://github.com/fluidicon.png)powerofneurogaming](https://github.com/powerofneurogaming/).
+You need a **GitHub account** before moving forward. [Create your account here](https://github.com/join "https://github.com/join") then send your username/ email to one of the leads to receive an invitation to join our GitHub @ [https://github.com/regamexrlab](https://github.com/regamexrlab)
 
 ### Installation
 
 1.  Go to [desktop.github.com](https://desktop.github.com/ "https://desktop.github.com/") and download the GitHub Desktop app. Make sure you download for the right OS.
 
-    ![](blob:https://pong.atlassian.net/31185e12-7754-46d5-a7c6-f342af4675a7#media-blob-url=true&id=b4a4c735-848f-47ed-8365-6612aedbc4cd&collection=contentId-868384769&contextId=868384769&mimeType=image%2Fpng&name=image-20210104-212224.png&size=69717&width=624&height=332&alt=)
+![GitHub Desktop download screenshot](https://cdn.discordapp.com/attachments/850060517653086299/900894585893564467/GitHub_Desktop.png)
 
 2.  Once you have installed GitHub Desktop, login to your account by navigating to File > Options > Accounts Tab > Sign in button next to [*GitHub.com*](http://github.com/ "http://GitHub.com").
 
@@ -50,14 +50,12 @@ For our purposes, we will be **cloning a repository**.
 
 1.  Select File > Clone Repository, or using the keyboard shortcut Ctrl + Shift + O.
 
-    ![](blob:https://pong.atlassian.net/5dadc532-b2c3-43cb-b7af-2353dc2e71d3#media-blob-url=true&id=1b8ae8f3-0128-416b-a62c-a55ce9938179&collection=contentId-868384769&contextId=868384769&mimeType=image%2Fpng&name=image-20210104-220110.png&size=8202&width=245&height=215&alt=)
+![Cloning repository in GitHub Desktop](https://cdn.discordapp.com/attachments/850060517653086299/900894829377110066/Clone_Repository.png)
 
-2.  If you have the PoNG workspace connected, you should see a repo list you can select. Set the local path to where you'd like the project to be saved locally. You can also use the URL to the repo, which you can find by going into a project's GitHub page and clicking the "*Code*" button. Alternatively, you can add *.git* after the page's URL (e.g. https://github.com/powerofneurogaming/SandTrap.git).
+2.  If you have the PoNG workspace connected, you should see a repo list you can select. Set the local path to where you'd like the project to be saved locally. You can also use the URL to the repo, which you can find by going into a project's GitHub page and clicking the "*Code*" button. Alternatively, you can add *.git* after the page's URL (e.g. https://github.com/regamexrlab/Loom.git).
 
-![](blob:https://pong.atlassian.net/c46484de-1bea-4862-890f-fca021ecd26c#media-blob-url=true&id=7fe967bd-7f6a-4e4f-8018-ecf4a9b08f0f&collection=contentId-868384769&contextId=868384769&mimeType=image%2Fpng&name=image-20210108-012601.png&size=22411&width=489&height=473&alt=)
-
-![](blob:https://pong.atlassian.net/e434c7fa-7fe5-43e3-9697-a80dd07edb77#media-blob-url=true&id=d5cdc00d-2ce6-42e0-b6cc-f48f61a2982c&collection=contentId-868384769&contextId=868384769&mimeType=image%2Fpng&name=image-20210108-012354.png&size=64692&width=932&height=471&alt=)
-
+![Repositories on GitHub Desktop](https://cdn.discordapp.com/attachments/850060517653086299/900895126522568765/Repositories.png)
+![Link of Repository](https://cdn.discordapp.com/attachments/850060517653086299/900895383704715384/Link_for_Repository.png)
 * * * * *
 
 Branching & Pull Requests
@@ -75,40 +73,39 @@ For our purpose, we will be learning how to **create a new branch, push,** and *
 
 1.  Make sure you are on the right repo & branch.
 
-    ![](blob:https://pong.atlassian.net/eab37bce-b15a-413b-9b5b-7aee36c133e5#media-blob-url=true&id=105ae5a2-c96c-42c1-8fcd-63f20f66fab8&collection=contentId-868384769&contextId=868384769&mimeType=image%2Fpng&name=image-20210104-213350.png&size=7032&width=380&height=38&alt=)
+![Right branch](https://cdn.discordapp.com/attachments/850060517653086299/900895864464224307/Right_Branch.png)
 
 2.  To create a new branch, click on the drop-down menu > New branch. Create a new name for the branch, then click "Create branch."\
-    ~Note: If you are creating a new version for your Jira story, name the branch as the story number (e.g. AP-407) and create a branch based on "develop."~
+<sub>Note: If you are creating a new version for your Jira story, name the branch as the story number (e.g. AP-407) and create a branch based on "develop."</sub>
 
-    ![](blob:https://pong.atlassian.net/da9b7169-b91e-47eb-a003-1d6773035eed#media-blob-url=true&id=ad70924c-9698-4176-a1b5-200d80541309&collection=contentId-868384769&contextId=868384769&mimeType=image%2Fpng&name=image-20210104-213503.png&size=74228&width=624&height=334&alt=)
+![Branch Name ](https://cdn.discordapp.com/attachments/850060517653086299/900896130253094922/Branch_Name.png)
 
 3.  Once you've worked on your project, GitHub Desktop will notice the changes made in that folder. In order to check against the version on the GitHub server, click on the button "Fetch origin" next to the branch menu.
 
-    ![](blob:https://pong.atlassian.net/a38c0f5f-bd58-4ed8-9f84-b3a11ef8400c#media-blob-url=true&id=9d3bb034-ef10-45b7-8690-b200c07ef6ad&collection=contentId-868384769&contextId=868384769&mimeType=image%2Fpng&name=image-20210104-213531.png&size=11781&width=384&height=47&alt=)
+![Fetch Origin](https://cdn.discordapp.com/attachments/850060517653086299/900896337174855690/Fetch_Origin.png)
 
 4.  This turns into either push or pull button when you have changes that can be pushed or pulled. Publish branch shows up when this is the first time you've made the branch and does the same thing as pushing.
 
-    ![](blob:https://pong.atlassian.net/c9c57a12-03db-4354-a464-9f572ceafeb2#media-blob-url=true&id=805332e3-eadf-48f2-9db3-17d83091db9f&collection=contentId-868384769&contextId=868384769&mimeType=image%2Fpng&name=image-20210104-213550.png&size=50170&width=516&height=246&alt=)
-
+![Push Origin ](https://cdn.discordapp.com/attachments/850060517653086299/900896599008481280/Push_Origin.png)
 5.  Before you push your version, you should Commit your changes, which creates a local save point in your version. Write a summary and description of what was worked when committing. Once you have committed, click *Push origin*.
 
-    ![](blob:https://pong.atlassian.net/2a4ae45f-e545-4593-b9eb-afde0d56e699#media-blob-url=true&id=36919ea6-377b-49e0-baad-947d28de9e9e&collection=contentId-868384769&contextId=868384769&mimeType=image%2Fpng&name=image-20210104-222608.png&size=43898&width=394&height=309&alt=)
+![Origin Notes](https://cdn.discordapp.com/attachments/850060517653086299/900896797239697478/Origin_Notes.png)
 
 6\. If you've finished working and need your feature branch to be merged into the develop branch, then you NEED to make a **pull request**,which allows for you to discuss with your teammate of the changes you will be making. Click on the "create a pull request" will take you to the browser, where you can write down the details to what will be merged into the branch.
 
-![](blob:https://pong.atlassian.net/7b2a0cd9-9192-4ab1-9cff-05dd0b992d27#media-blob-url=true&id=0f0e77f6-eac7-49ce-bec2-b7c0b09dc4a2&collection=contentId-868384769&contextId=868384769&mimeType=image%2Fpng&name=image-20210104-225753.png&size=26355&width=491&height=108&alt=)
+![Pull Request ](https://cdn.discordapp.com/attachments/850060517653086299/900897016002011196/PR.png)
 
 7\. This will then take you to the open pull request (PR) page. Write down the details on what was worked on in this branch. PRs should have a reviewer that will look over your work before merging branches together. Add a reviewer on the right side before submitting the pull request.
 
-![](blob:https://pong.atlassian.net/0202e9ba-675b-487d-8655-94b0b1b04cbb#media-blob-url=true&id=44de29ea-b691-4e7e-89ba-4663722c5a1d&collection=contentId-868384769&contextId=868384769&mimeType=image%2Fpng&name=image-20210104-213830.png&size=70129&width=1283&height=571&alt=)
+![Pull Request on GitHub](https://cdn.discordapp.com/attachments/850060517653086299/900897227143274506/Pull_Request_GitHub.png)
 
-Make sure to check you're requesting to merge into the correct branch. PoNG Center PRs into the **Develop branch**, and uses the Main branch for publication.
+Make sure to check you're requesting to merge into the correct branch. ReGame-XR PRs into the **Develop branch**, and uses the Main branch for publication.
 
 8\. The final step is other team members reviewing and approving your PR. If all conflicts are resolved then click *Merge pull request.* After that, the icon should turn purple and your branch has been merged!
 
-![](blob:https://pong.atlassian.net/0913d35b-976f-4cab-9321-fbb8d850e46c#media-blob-url=true&id=3b8ab6ba-c7bc-4b8e-aa24-c87112beadfa&collection=contentId-868384769&contextId=868384769&mimeType=image%2Fpng&name=image-20200508-205509.png&size=29574&width=780&height=510&alt=)
+![Merged Request](https://cdn.discordapp.com/attachments/850060517653086299/900897594786607114/Merged.png)
 
-Now that you have an understanding of version control, head over to [Our Git Flow](https://pong.atlassian.net/wiki/spaces/PS/pages/552501254) to learn about how PoNG Center implements this process in our game dev cycle!
+✔️Now that you have an understanding of version control, head over to [Our Git Flow](https://pong.atlassian.net/wiki/spaces/PS/pages/552501254) to learn about how PoNG Center implements this process in our game dev cycle!
 
 * * * * *
 
