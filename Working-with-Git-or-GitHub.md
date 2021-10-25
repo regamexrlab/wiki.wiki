@@ -1,8 +1,8 @@
-#### This guide will run down all of the basics you will need to know about version control and to start contributing code to our git repository.
+This guide will run down all of the basics you will need to know about version control and to start contributing code to our git repository.
 
-#### We will provide instructions on how to begin the version control journey using the GitHub Desktop app. You will learn how to install the necessary programs, clone repositories from our GitHub, branch when assigned to work on the project, and handle pull requests.
+We will provide instructions on how to begin the version control journey using the GitHub Desktop app. You will learn how to install the necessary programs, clone repositories from our GitHub, branch when assigned to work on the project, and handle pull requests.
 
-#### Feel free to use any program you are familiar with to interface with Git. You are not required to use Github Desktop or the command line. We are using it because it is the fastest way to get new people onboarded.
+Feel free to use any program you are familiar with to interface with Git. You are not required to use Github Desktop or the command line. We are using it because it is the fastest way to get new people onboarded.
 
 * * * * *
 
@@ -105,7 +105,7 @@ Make sure to check you're requesting to merge into the correct branch. ReGame-XR
 
 ![Merged Request](https://cdn.discordapp.com/attachments/850060517653086299/900897594786607114/Merged.png)
 
-✔️Now that you have an understanding of version control, head over to [Our Git Flow](https://pong.atlassian.net/wiki/spaces/PS/pages/552501254) to learn about how PoNG Center implements this process in our game dev cycle!
+✔️Now that you have an understanding of version control, head over to [Our Git Flow](https://github.com/regamexrlab/wiki/wiki/Our-Git-Flow) to learn about how ReGame-XR implements this process in our game dev cycle!
 
 * * * * *
 
