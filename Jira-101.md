@@ -39,7 +39,7 @@ Think of these as administrative tasks. It's usually something that you can get 
 
 ### Story
 
-Stories = product to show for. This is closer to project building tickets, where you're working toward a finished product. Each story could be a feature or component of the project that needs working on. This type of work would need **reviewers** to do quality control on it**.**
+Stories = product to show for. This is closer to project building tickets, where you're working toward a finished product. Each story could be a feature or component of the project that needs working on. This type of work would need **reviewers** to do quality control on it.
 
 <i>Note: Both tasks and stories require Epics and Exit Criteria!</i>
 
