@@ -2,7 +2,7 @@
 
 This doc was written with the assumption that you are familiar with Git/Github and Jira. If you are not familiar with any of these tools, please refer to these links before continuing:
 
-[How to Use Jira](https://github.com/regamexrlab/wiki/wiki/Jira-&-Confluence "https://github.com/regamexrlab/wiki/wiki/Jira-&-Confluence")
+[How to Use Jira](https://github.com/regamexrlab/wiki/wiki/Jira-101 "https://github.com/regamexrlab/wiki/wiki/Jira-101")
 
 [Working w/ Git or Github](https://github.com/regamexrlab/wiki/wiki/Working-with-Git-or-GitHub "https://github.com/regamexrlab/wiki/wiki/Working-with-Git-or-GitHub")
 
