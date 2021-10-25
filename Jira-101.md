@@ -66,22 +66,23 @@ Epics serve as a way to group your work under a big umbrella. It's very helpful 
 
 5.  The issue should appear at the bottom of the Backlog.
 
-❗ **EVERYONE** should be writing tickets based on the needs of the project, but you're responsible for reaching out to the team to fix the tickets for everyone to understand.
+<i>❗ **EVERYONE** should be writing tickets based on the needs of the project, but you're responsible for reaching out to the team to fix the tickets for everyone to understand.</i>
+-----
 
-### Ticket breakdown
+### How to write a ticket
 
 Tickets are broken down into several components:
 
 -   **Summary -** Subject line of the ticket
 
--   **Description -** Importance of this ticket. Stories usually follow this format for the description\
-    As a *(receiver of this product*), (*what the receiver should gain out of this work),* because *(the reason why this work is critical for the receiver).*
+-   **Description -** Importance of this ticket. Preface all ticket descriptions with the phrase\
+    As a *(receiver of this product*), (*what the receiver should gain out of this work),* because *(the reason why this work is critical for the receiver).* This helps us keep our target audience in mind and what we are trying to achieve with each ticket.
 
--   **Exit Criteria** - This needs to have bullet points of DELIVERABLES that need to be completed in order for the ticket to be considered done.
+-   **Exit Criteria** - Bullet points of DELIVERABLES that need to be completed in order for the ticket to be considered done.
 
 -   **Assignee -** Person responsible for finishing the ticket.
 
--   **Story Point** (stories only) - Value set by the team to quantify a ticket's workload/complexity. To determine the number, think of the steps it may take to complete the ticket. Uses the Fibonacci sequence (1, 2, 3, 5, 8, 13, 21, 34).
+-   **Story Point** (stories only) - Value set by the team to quantify a ticket's workload/complexity. To determine the number, think of the steps it may take to complete the ticket. Uses the Fibonacci sequence (1, 2, 3, 5, 8, 13, 21, 34). This value is set during our open/close meetings.
 -----
 ![Example of a ticket](https://cdn.discordapp.com/attachments/850060517653086299/900830174508109864/Ticket_example.png)
 -----
