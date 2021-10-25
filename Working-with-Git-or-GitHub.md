@@ -47,8 +47,9 @@ There are several actions you can take for version control.
 3.  **Add a local repo**: This copies over the local project folder onto GitHub Desktop.
 
 For our purposes, we will be **cloning a repository**.
+------
 
-1.  Select File > Clone Repository, or using the keyboard shortcut Ctrl + Shift + O.
+1.  Select File > Clone Repository, or use the keyboard shortcut Ctrl + Shift + O.
 
 ![Cloning repository in GitHub Desktop](https://cdn.discordapp.com/attachments/850060517653086299/900894829377110066/Clone_Repository.png)
 
@@ -70,6 +71,7 @@ Different versions of the project are saved as **branches.** With these branches
 3.  **Merge branch**: Combine two versions of the project into one.
 
 For our purpose, we will be learning how to **create a new branch, push,** and **merge**.
+------
 
 1.  Make sure you are on the right repo & branch.
 
@@ -106,61 +108,6 @@ Make sure to check you're requesting to merge into the correct branch. ReGame-XR
 ![Merged Request](https://cdn.discordapp.com/attachments/850060517653086299/900897594786607114/Merged.png)
 
 ✔️Now that you have an understanding of version control, head over to [Our Git Flow](https://github.com/regamexrlab/wiki/wiki/Our-Git-Flow) to learn about how ReGame-XR implements this process in our game dev cycle!
-
-* * * * *
-
-Advanced Tools: Jira Smart Commands
------------------------------------
-
-These are special commands build into Jira that can be used to streamline your workflow when you are committing changes to your code on GitHub Desktop.
-
-I will be going over three commands that do the following: comment on work tickets, move work tickets between swimlanes, and connect work tickets to git branches.
-
-The commands must be placed in the subject or description area of a git commit and then push to the repo.
-
-![](blob:https://pong.atlassian.net/29600a2c-90c9-4043-9d98-04f3e2c195b6#media-blob-url=true&id=7bffd20b-22f3-4457-b820-4ea588458b33&collection=contentId-868384769&contextId=868384769&mimeType=image%2Fpng&name=image-20210409-045939.png&size=12055&width=716&height=214&alt=)
-
-~The first two examples will work but the last one won't because the work ticket tag is in the subject and the actual command is in the description. The whole command needs to be placed in one section.~
-
-Commands also work on the command line and SourceTree
-
-#### Comments:
-
-`1[Ticket Tag] #comment [comment text] 2 3AP-100 #comment add a comment // Will write a comment on the AP-100 work ticket`
-
-Using this command will write a comment in the comment section below a work ticket.
-
-#### Transitions:
-
-`1[Ticket Tag] #[Location] 2 3AP-100 #IN-PROGRESS // Moves ticket to the in progress swimlane`
-
-This command moves tickets to different swimlanes. A very useful command that will save you quite a few visits to the Jira board.
-
-Note that swimlane locations must be in all caps and any spaces replaced with dashes.
-
-Here is what all locations we use will look like: #TO-DO, #IN-PROGRESS, #QA, #DONE
-
-#### Connecting branches to tickets:
-
-If you create a branch with the same name as a Ticket Tag it will link that branch to the ticket.
-
-![](blob:https://pong.atlassian.net/2de639c8-0160-481c-9380-e134be871aed#media-blob-url=true&id=3c69a07d-f120-41b5-8572-906d7834ead8&collection=contentId-868384769&contextId=868384769&mimeType=image%2Fpng&name=image-20210409-052531.png&size=37749&width=1015&height=391&alt=)
-
-![](blob:https://pong.atlassian.net/4698e158-e7b3-4912-8d84-4bd4e1e8aa73#media-blob-url=true&id=7ca01197-4e29-421c-83b3-ce2b7fc427fd&collection=contentId-868384769&contextId=868384769&mimeType=image%2Fpng&name=image-20210409-060351.png&size=5694&width=923&height=102&alt=)
-
-If you click on the branch it will take you to this window where you can create a pull request for the branch.
-
-![](blob:https://pong.atlassian.net/ac74c2d0-5647-4735-b623-65550677b258#media-blob-url=true&id=12359753-bc2e-4f04-bb8c-955906f86b09&collection=contentId-868384769&contextId=868384769&mimeType=image%2Fpng&name=image-20210409-055329.png&size=3302&width=395&height=113&alt=)
-
-![](blob:https://pong.atlassian.net/1f968b9f-303c-457a-b961-ad05b0599618#media-blob-url=true&id=b8a7a99e-6333-445a-8a7f-d3513553f7e8&collection=contentId-868384769&contextId=868384769&mimeType=image%2Fpng&name=image-20210409-055555.png&size=10510&width=943&height=175&alt=)
-
-Once the Pull Request is made it will also be displayed on the work ticket with the status of the PR. This is more a general function than a command but it is still useful and can speed the pull request process.
-
-#### Combining Commands:
-
-You can also combine commands on one line like so...
-
-`1AP-100 #DONE #comment just finished // Will move AP-100 to done and 2 leave a comment saying "just finished"`
 
 * * * * *
 
