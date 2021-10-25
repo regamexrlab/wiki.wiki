@@ -11,7 +11,7 @@ To get to our main Jira, Enter the URL into our Jira page at [regamexr.atlassian
 #### **Jira board** is the visualization of all the tasks and their details such as status, assignee, epics, and even due dates.
 
 ![Example of a Jira board](https://cdn.discordapp.com/attachments/850060517653086299/900745345225609296/image-20210910-145058.png)
-<i>Example of a Jira Board</i>
+<i><sub>Example of a Jira Board</sub></i>
 
 To access the Jira board,
 
