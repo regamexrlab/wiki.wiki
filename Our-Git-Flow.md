@@ -47,7 +47,7 @@ As much as we want to get things done right the first try, that is not usually t
 
 During the PR review process its possible for you to run into a **merge conflict**. This is an event that occurs when Git is unable to automatically resolve differences in code between two commits. 
 
-![Merge Conflicts](https://cdn.discordapp.com/attachments/850060517653086299/900877842882121818/Merge_Conflict.png)
+![Merge Conflicts](https://cdn.discordapp.com/attachments/850060517653086299/900877842882121818/Merge_Conflict.png)<br>
 <i>This picture illustrates a simple example of a merge conflict. Since the same text has been altered, when develop is pulled into main is will cause conflicts.</i>
 
 **Step by Step Guide:**\
