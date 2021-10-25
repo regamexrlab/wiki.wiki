@@ -80,13 +80,13 @@ Tickets are broken down into several components:
 -   **Exit Criteria** - This needs to have bullet points of DELIVERABLES that need to be completed in order for the ticket to be considered done.
 
 -   **Assignee -** Person responsible for finishing the ticket.
+
+-   **Story Point** (stories only) - Value set by the team to quantify a ticket's workload/complexity. To determine the number, think of the steps it may take to complete the ticket. Uses the Fibonacci sequence (1, 2, 3, 5, 8, 13, 21, 34).
 -----
 ![Example of a ticket](https://cdn.discordapp.com/attachments/850060517653086299/900830174508109864/Ticket_example.png)
 -----
 
 There are also optional components that vary based on the type of ticket:
-
--   **Story Point** (stories only) - Value set by the team to quantify a ticket's workload/complexity. To determine the number, think of the steps it may take to complete the ticket. Uses the Fibonacci sequence (1, 2, 3, 5, 8, 13, 21, 34).
 
 -   **Collaborator** - Person you're working on the ticket with.
 
