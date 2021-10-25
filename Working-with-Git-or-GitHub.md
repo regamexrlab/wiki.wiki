@@ -53,7 +53,7 @@ For our purposes, we will be **cloning a repository**.
 
 ![Cloning repository in GitHub Desktop](https://cdn.discordapp.com/attachments/850060517653086299/900894829377110066/Clone_Repository.png)
 
-2.  If you have the PoNG workspace connected, you should see a repo list you can select. Set the local path to where you'd like the project to be saved locally. You can also use the URL to the repo, which you can find by going into a project's GitHub page and clicking the "*Code*" button. Alternatively, you can add *.git* after the page's URL (e.g. https://github.com/regamexrlab/Loom.git).
+2.  If you have the ReGame-XR workspace connected, you should see a repo list you can select. Set the local path to where you'd like the project to be saved locally. You can also use the URL to the repo, which you can find by going into a project's GitHub page and clicking the "*Code*" button. Alternatively, you can add *.git* after the page's URL (e.g. https://github.com/regamexrlab/Loom.git).
 
 ![Repositories on GitHub Desktop](https://cdn.discordapp.com/attachments/850060517653086299/900895126522568765/Repositories.png)
 ![Link of Repository](https://cdn.discordapp.com/attachments/850060517653086299/900895383704715384/Link_for_Repository.png)
