@@ -66,7 +66,7 @@ Epics serve as a way to group your work under a big umbrella. It's very helpful 
 
 5.  The issue should appear at the bottom of the Backlog.
 
-<i>❗ **EVERYONE** should be writing tickets based on the needs of the project, but you're responsible for reaching out to the team to fix the tickets for everyone to understand.</i>
+❗ _**EVERYONE** should be writing tickets based on the needs of the project, but you're responsible for reaching out to the team to fix the tickets for everyone to understand._
 -----
 
 ### How to write a ticket
