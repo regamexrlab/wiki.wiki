@@ -56,7 +56,7 @@ Epics serve as a way to group your work under a big umbrella. It's very helpful 
 
 ##### The Backlog is where tickets are created and stored before they are chosen to be worked on
 
-1.  First---click on the *Scrum Tasks* board.
+1.  Click on the *Scrum Tasks* board.
 
 2.  Go to the Backlog by clicking *Backlog* on the sidebar
 
@@ -66,7 +66,7 @@ Epics serve as a way to group your work under a big umbrella. It's very helpful 
 
 5.  The issue should appear at the bottom of the Backlog.
 
-_**EVERYONE** should be writing tickets based on the needs of the project, but you're responsible for reaching out to the team to fix the tickets for everyone to understand._
+_**EVERYONE** should write tickets based on the needs of the project, but you're responsible for reaching out to the team to fix the tickets for everyone to understand._
 
 -----
 
