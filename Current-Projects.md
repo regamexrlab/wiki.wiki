@@ -1,4 +1,4 @@
-Below are projects that ReGame-XR is currently developing. 
+Below are projects that ReGame-XR is currently developing. Please reach out to the Project Lead with any questions about each of these projects.
 ## **Target Tap Task (AACPDM)**
  
 Many kids with hemiplegic cerebral palsy find it difficult to coordinate eye and hand movements, making activities of daily living challenging. Current assessment methods are too simple because they don’t evaluate eye-hand coordination impairments under realistic conditions. 
