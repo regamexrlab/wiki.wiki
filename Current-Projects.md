@@ -37,7 +37,7 @@ Project Lead: Sundararaman Rengarajan
 In academia, we recognize that a multiplayer network is an essential next step for cooperative testing.  Our goal is to establish a fast network for the Multiplayer VR Community Center to link multiple Vive Pro Eye VR headsets and place players into the same virtual room, regardless of their physical location in the real world. This VR Community Center will also be the central hub that encompasses VR assessment tests and interventions that come out of our lab. 
 
 ### **Loom**
-Loom is the first VR game to be implemented into the hub. It is a co-op game where players replicate the model of a patterned, colored block model, but must work together, as they are limited to interacting with a specific type of block. The use of VIVE Pro Eye to measure eye-tracking and pupilometry allows us to connect these physiological behaviors to the social interaction and motivation between individuals on the Autism Spectrum and another player (AI).
+Loom is the first VR game to be implemented into the hub. It is a co-op game where players replicate the model of a patterned, colored block model, but each player is limited to only interacting with a specific type of block. The use of VIVE Pro Eye to measure eye-tracking and pupilometry allows us to connect these physiological behaviors to the social interaction and motivation between individuals on the Autism Spectrum and another player (AI).
 
 Project Lead: Trent Simmons
 
