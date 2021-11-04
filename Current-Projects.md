@@ -24,7 +24,7 @@ With a ball-bouncing task set up in an immersive and safe virtual environment. B
 
 Project Lead: Minxin Cheng
 
-## **Predictive Impairment in Autism (PIA)**
+## **Attention in Prediction Impairment in Autism (APIA) **
  
 Autism Spectrum Disorder (ASD) can be characterized by multiple symptoms, some of them being difficulty interacting with others, repetitive behaviors, and high sensitivities to stimuli. In 2014, Dr. Pawan Sinha from MIT and the group postulated a new theory called “Predictive Impairment in Autism” theory wherein the group suggested that the core symptoms of autism might be the manifestations of an impaired/ poor ability to predict events and reactions. Therefore, the repetitive behaviors and the obsession for a highly structured environment might be the coping strategies to deal with the unpredictable “magical” world. The researchers feel that if the theory is validated, there’ll be a new avenue for interventions. Currently, the treatments for autism are driven by the end symptoms, and if the prediction is the key element dictating these symptoms, we can focus our treatments on addressing this inability. Currently, there is some evidence supporting this theory but they come with controversies.
  
