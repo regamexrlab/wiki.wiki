@@ -12,11 +12,9 @@ We use low-cost virtual reality headsets and trackers that measure eye and hand 
 Project Lead: Minxin Cheng
 
 
-## **Ball Bounce (Qual Project)**
+## **VR Paddle Task**
  
-Movement impairment is a common co-occurring symptom in children on the autism spectrum, specifically, integrating visual-spatial and temporal characteristics of action is challenging for many children on the autism spectrum disorders. The impaired perception-action coupling makes some everyday activities very challenging, from simple tasks such as catching a ball to more complex tasks such as driving a car.
- 
-With a ball-bouncing task set up in an immersive and safe virtual environment. By measuring children’s eye movement, hand movement, (and muscle activities). We hope to understand:
+Research on motor impairments for individuals with ASD has been growing in recent years. However, motor impairments are still not well assessed in this population. Currently, there are no published clinical guidelines that are available to direct physical therapy interventions. Motor impairments for individuals with ASD are thought to be caused by difficulties in sensorimotor integration, which lead to difficulties engaging in dynamic activities in daily life, from catching a ball to driving a car. This study proposes to use a ball-bouncing task – a simple dynamic task with temporal and spatial constraints on movement in an immersive virtual reality environment, to evaluate if children with ASD are able to adapt their temporal-spatial strategy, improve motor performance, and further acquire the motor skill. The questions that drive this project are:
  
 * How is their perception-action coupling in real-time during this dynamic changing task
 * Would they make better prediction and adaptation over the practice
