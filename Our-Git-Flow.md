@@ -64,9 +64,14 @@ Sometimes they are typos, small misunderstandings, or developers deviate from th
 
 ![Compare Merge Request](https://cdn.discordapp.com/attachments/850060517653086299/900879525859184660/Compare_Merge_Request.png)
 
-As you can see, the right side is being compared to the left side.  Scroll down and you will see the line by line differences between the code. This [link](https://github.com/octocat/linguist/compare/master...octocat:an-example-comparison-for-docs "https://github.com/octocat/linguist/compare/master...octocat:an-example-comparison-for-docs") will take you to a repo with examples of merge conflicts.
+As you can see, the right side is being compared to the left side.  Scroll down and you will see the line-by-line differences between the code. This [link](https://github.com/octocat/linguist/compare/master...octocat:an-example-comparison-for-docs "https://github.com/octocat/linguist/compare/master...octocat:an-example-comparison-for-docs") will take you to a repo with examples of merge conflicts.
 
 <i>※ You do not need to start the pull request to see the comparison </i>
+
+Every story in the ticket needs a person to QA, which in GitHub terms would be a reviewer. 
+
+The description in the PR should cover the steps and all the exit criteria that must be met for the reviewer to approve.  You must get approval from the reviewer before merging the branches! 
+
 
 * * * * *
 
