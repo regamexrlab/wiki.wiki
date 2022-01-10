@@ -72,6 +72,7 @@ Every story in the ticket needs a person to QA, which in GitHub terms would be a
 
 The description in the PR should cover the steps and all the exit criteria that must be met for the reviewer to approve.  You must get approval from the reviewer before merging the branches! 
 
+![Example of Pull Request](https://cdn.discordapp.com/attachments/850060517653086299/930148323623567410/PR.png)
 
 * * * * *
 
