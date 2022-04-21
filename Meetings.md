@@ -19,7 +19,7 @@ ReGame-XR has 3 regular meetings each sprint with different purposes.
 | When | Biweekly on Fridays @12PM |
 | Where | Discord server, Discussion Call #1 |
 | Why | Reflect on improvements and downfalls of this sprint, and size & assign tickets that will be pulled into the new sprint. |
-| How | There are two parts to the open/close: <br><br> 1. Retrospective – Everyone takes 5 minutes to write in chat their opinions on the following: <ul> <li>Start: What improvements should the team begin doing in the next cycle?</li> <li>Stop: What didn’t work in the closing sprint and should be ceased?</li> <li>Keep: What worked well in the closing sprint and need to be part of the team’s core activities?</li> </ul> 2. Sprint Open – The tickets in the backlog will be pulled up to be worked on for the next sprint.</ul> |
+| How | There are two parts to the open/close: <br><br> 1. Retrospective – Everyone takes 5 minutes to write in chat their opinions on the following: <ul> <li>Start: What improvements should the team begin doing in the next cycle?</li> <li>Stop: What didn’t work in the closing sprint and should be ceased?</li> <li>Keep: What worked well in the closing sprint and need to be part of the team’s core activities?</li> </ul> 2. Sprint Open – The tickets in the backlog will be pulled up to be worked on for the next sprint. The Clopen is wrapped up by everyone sharing their goals for the sprint.</ul> |
 
 * * * * *
 <p>&nbsp;</p>
