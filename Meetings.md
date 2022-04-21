@@ -26,9 +26,9 @@ ReGame-XR has 3 regular meetings each sprint with different purposes.
 
 | | Backlog Grooming |
 | --- | --- |
-| Who | Voluntary, but everyone is welcome to join.  |
+| Who | Voluntary, per project-based |
 | What | 60 minute to discuss the clarity of each ticket |
-| When | Weekly |
-| Where | Discord server, Discussion Call #1 |
+| When | Decided by the team |
+| Where | Discord server or in-person |
 | Why | Clarifying each tickets avoids confusion on the goal of the ticket, allowing an efficient open/close meeting. |
 | How | 1. First week of the sprint: Read through the content of each ticket, and how it can be clearer. <br> 2. Second week of the sprint: Prioritize the tickets from top to bottom in the order of  importance, and also those tickets from the backlog that have been worked on.  |
